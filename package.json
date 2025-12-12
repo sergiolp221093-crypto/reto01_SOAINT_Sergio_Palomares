@@ -1,0 +1,19 @@
+{
+  "name": "playwright-reto01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.1",
+    "playwright": "^1.45.0"
+  }
+}
